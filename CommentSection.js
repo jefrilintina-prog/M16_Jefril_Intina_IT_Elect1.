@@ -3,8 +3,8 @@ import { View, Text, FlatList, TextInput, TouchableOpacity, StyleSheet } from "r
 
 export default function CommentSection() {
   const [comments, setComments] = useState([
-    { id: "1", text: "Maayong gabie" },
-    { id: "2", text: "Kung ako nalang diay?" },
+    { id: "1", text: "Hi langga" },
+    { id: "2", text: "Free ka karun langga?" },
   ]);
   const [newComment, setNewComment] = useState("");
 
@@ -37,7 +37,7 @@ export default function CommentSection() {
       <View style={styles.inputRow}>
         <TextInput
           style={styles.input}
-          placeholder="Write a comment..."
+          placeholder="Comment pd..."
           value={newComment}
           onChangeText={setNewComment}
         />
@@ -50,7 +50,7 @@ export default function CommentSection() {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, padding: 10, backgroundColor: "#fff" },
+  container: { flex: 1, padding: 10, backgroundColor: "lightblue" },
   commentBox: {
     flexDirection: "row",
     alignItems: "center",
@@ -76,7 +76,6 @@ const styles = StyleSheet.create({
     borderColor: "#ccc",
     borderRadius: 20,
     paddingHorizontal: 15,
-    marginBottom: 50,
   },
   sendBtn: {
     marginLeft: 10,
@@ -84,7 +83,6 @@ const styles = StyleSheet.create({
     paddingHorizontal: 15,
     justifyContent: "center",
     borderRadius: 20,
-    marginBottom: 50,
   },
   sendText: { color: "#fff", fontWeight: "600" },
 });
